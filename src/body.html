@@ -1,0 +1,467 @@
+<div id="stage">
+<div id="phone">
+
+<!-- STATUS BAR -->
+<div id="sb" class="dk">
+  <span class="sb-t">9:41</span>
+  <div class="sb-r">
+    <div class="sig"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
+    <span style="font-size:11px">5G</span>
+    <div class="batt"><div class="batt-f"></div></div>
+  </div>
+</div>
+
+<!-- APP HEADER -->
+<div id="hdr">
+  <span class="hdr-back" id="hback" onclick="goBack()">‹</span>
+  <div class="hdr-av" id="hav" style="background:#2563EB" onclick="nav('identity')">UA</div>
+  <span class="hdr-title" id="htitle">Citizen Wallet</span>
+  <div class="hdr-ic" onclick="openMo('mo-notif')">🔔<div class="nd"></div></div>
+  <div class="hdr-ic" id="gov-btn" onclick="nav('govdash')" style="font-size:13px;font-weight:700;color:var(--t2)">GOV</div>
+</div>
+
+<!-- ═══════════ SPLASH ═══════════ -->
+<div id="s-splash" class="scr on" style="align-items:center;justify-content:center">
+  <div style="text-align:center;padding:32px 28px">
+    <div class="sp-logo">🇷🇼</div>
+    <div class="sp-title">Rwanda<br>Citizen Wallet</div>
+    <div class="sp-sub">Africa's First AI-Native DPI 2.0<br>Identity · BISE · Finance · Services</div>
+    <div class="sp-pills">
+      <span class="sp-pill" style="background:var(--gl);color:var(--g2)">Progressive Identity</span>
+      <span class="sp-pill" style="background:var(--bl);color:var(--b2)">BISE Engine</span>
+      <span class="sp-pill" style="background:var(--gl);color:var(--g2)">10-Layer DPI</span>
+      <span class="sp-pill" style="background:#F5F3FF;color:var(--pur)">Sovereign AI</span>
+    </div>
+    <div class="sp-loader"><div class="sp-lfill" id="splf"></div></div>
+  </div>
+</div>
+
+<!-- ═══════════ LOGIN ═══════════ -->
+<div id="s-login" class="scr">
+  <div class="login-wrap">
+    <div class="lg-av" id="lg-av">UA</div>
+    <div class="lg-name" id="lg-name">Uwimana Amelia</div>
+    <div class="lg-id">BISE-WAL-3847-2901</div>
+    <div class="bio-box" id="biob" onclick="doBio()">
+      <span class="bio-em" id="bioem">👆</span>
+      <div class="bio-txt" id="biotxt">Touch to Authenticate</div>
+      <div class="bio-sub">Fingerprint · Face · Voice</div>
+    </div>
+    <div class="or-line">or use PIN</div>
+    <div class="pin-dots" id="pindots">
+      <div class="pd" id="pd0"></div><div class="pd" id="pd1"></div>
+      <div class="pd" id="pd2"></div><div class="pd" id="pd3"></div>
+      <div class="pd" id="pd4"></div><div class="pd" id="pd5"></div>
+    </div>
+    <div class="kpad">
+      <div class="kk" onclick="kp('1')">1</div><div class="kk" onclick="kp('2')">2</div><div class="kk" onclick="kp('3')">3</div>
+      <div class="kk" onclick="kp('4')">4</div><div class="kk" onclick="kp('5')">5</div><div class="kk" onclick="kp('6')">6</div>
+      <div class="kk" onclick="kp('7')">7</div><div class="kk" onclick="kp('8')">8</div><div class="kk" onclick="kp('9')">9</div>
+      <div class="kk kk-e"></div><div class="kk" onclick="kp('0')">0</div><div class="kk" onclick="kpdel()">⌫</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ HOME ═══════════ -->
+<div id="s-home" class="scr" style="background:var(--bg)">
+  <!-- Hero with parallax -->
+  <div class="home-hero" id="hhero">
+    <div class="hhb hhb1" id="hhb1"></div>
+    <div class="hhb hhb2" id="hhb2"></div>
+    <div class="hh-top">
+      <div>
+        <div class="hh-greeting" id="hh-greet">Muraho, Amelia 👋</div>
+        <div class="hh-sub" id="hh-sub">Gold Citizen · Kigali City</div>
+      </div>
+      <div class="hh-av" id="hh-av" style="background:#2563EB" onclick="nav('identity')">UA</div>
+    </div>
+    <!-- Gauge -->
+    <div class="gauge-section">
+      <div class="gauge-wrap">
+        <svg id="hgauge" width="110" height="88" viewBox="0 0 110 88"></svg>
+        <div class="gauge-center">
+          <div class="g-num" id="hg-num">784</div>
+          <div class="g-max">/ 900</div>
+        </div>
+      </div>
+      <div class="gauge-right">
+        <div class="g-title">BISE Intelligence Score</div>
+        <div class="g-badge" id="hg-badge">✦ Gold Citizen</div>
+        <div class="g-rank" id="hg-rank">Top 23% · Kigali City</div>
+        <div style="display:flex;gap:5px;margin-top:7px">
+          <div style="background:rgba(0,200,150,.1);border-radius:7px;padding:4px 8px;text-align:center">
+            <div style="font-family:'Syne',sans-serif;font-size:13px;font-weight:800;color:var(--g2)" id="hg-trend">+19</div>
+            <div style="font-size:8px;color:var(--sub)">Mo</div>
+          </div>
+          <div style="background:rgba(37,99,235,.1);border-radius:7px;padding:4px 8px;text-align:center">
+            <div style="font-family:'Syne',sans-serif;font-size:13px;font-weight:800;color:var(--b2)" id="hg-year">+106</div>
+            <div style="font-size:8px;color:var(--sub)">Yr</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Sub scores -->
+    <div class="hscroll sub-score-row" id="h-subscores"></div>
+  </div>
+
+  <!-- Balance card -->
+  <div class="bal-card">
+    <div class="bc-chip" id="bc-chip">BISE Verified ✓</div>
+    <div class="bc-glow bc-glow1"></div>
+    <div class="bc-glow bc-glow2"></div>
+    <div class="bc-lbl">Available Balance</div>
+    <div class="bc-amt" id="h-bal">RWF 847,500</div>
+    <div class="bc-id">BISE-WAL-3847-2901</div>
+    <div class="bc-row">
+      <div class="bc-mini" id="h-sav"><div class="bc-ml">Savings</div><div class="bc-mv">250K</div></div>
+      <div class="bc-mini" id="h-inv"><div class="bc-ml">Invested</div><div class="bc-mv">125K</div></div>
+      <div class="bc-mini" id="h-usd"><div class="bc-ml">USD Stable</div><div class="bc-mv">$127</div></div>
+    </div>
+  </div>
+
+  <!-- Quick actions -->
+  <div class="qa-row">
+    <div class="qa" onclick="nav('wallet')"><div class="qa-ic">📤</div><div class="qa-lbl">Send</div></div>
+    <div class="qa" onclick="nav('wallet')"><div class="qa-ic">📥</div><div class="qa-lbl">Receive</div></div>
+    <div class="qa" onclick="nav('wallet')"><div class="qa-ic">📷</div><div class="qa-lbl">QR</div></div>
+    <div class="qa" onclick="nav('marketplace')"><div class="qa-ic">🏦</div><div class="qa-lbl">Banks</div></div>
+    <div class="qa" onclick="nav('marketplace')"><div class="qa-ic">🌾</div><div class="qa-lbl">Agri</div></div>
+    <div class="qa" onclick="nav('marketplace')"><div class="qa-ic">🏛️</div><div class="qa-lbl">Gov</div></div>
+    <div class="qa" onclick="openMo('mo-switch')"><div class="qa-ic">📱</div><div class="qa-lbl">Switch#</div></div>
+    <div class="qa" onclick="nav('ai')"><div class="qa-ic">🤖</div><div class="qa-lbl">AI</div></div>
+  </div>
+
+  <!-- Content area -->
+  <div style="padding:0 16px 100px">
+    <!-- AI insight -->
+    <div style="background:linear-gradient(135deg,#E8F5FF,#F0FBF7);border:1.5px solid var(--bm);border-radius:var(--rl);padding:12px;margin-top:12px;cursor:pointer" onclick="nav('ai')">
+      <div style="display:flex;gap:9px;align-items:flex-start">
+        <div style="width:34px;height:34px;border-radius:10px;background:var(--bl);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0">🤖</div>
+        <div><div style="font-size:12px;font-weight:800;color:var(--t1);margin-bottom:3px">AI Advisor</div><div style="font-size:11px;color:var(--t2);line-height:1.5" id="h-aitip">Pay BK Visa before Dec 31 → <strong>+8 BISE pts</strong></div></div>
+      </div>
+    </div>
+    <!-- Transactions -->
+    <div class="sh2"><h3>Recent Activity</h3><a onclick="nav('wallet')">All →</a></div>
+    <div class="card card-sm" id="h-txns"></div>
+    <!-- Live feed -->
+    <div class="sh2"><h3>Live Activity</h3></div>
+    <div class="card card-sm" id="h-feed"></div>
+  </div>
+</div>
+
+<!-- ═══════════ IDENTITY ═══════════ -->
+<div id="s-identity" class="scr" style="background:var(--bg);overflow-y:auto;padding-bottom:90px">
+  <div style="padding:10px 0 0">
+    <!-- NID Card -->
+    <div class="nid-scene" id="nidc" onclick="this.classList.toggle('fl')">
+      <div class="nid-inn">
+        <div class="nid-face nid-f">
+          <div style="display:flex;justify-content:space-between;margin-bottom:10px">
+            <div><div style="font-size:18px">🇷🇼</div><div style="font-size:8px;color:rgba(255,255,255,.6);letter-spacing:1.5px;text-transform:uppercase">Republic of Rwanda</div><div style="font-size:10px;font-weight:700;color:#fff">National Identity Card</div></div>
+            <div style="width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.15);border:1.5px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-size:18px" id="nid-em">👤</div>
+          </div>
+          <div style="font-family:'Syne',sans-serif;font-size:16px;font-weight:800;color:#fff;margin-bottom:5px" id="nid-name">Uwimana Amelia</div>
+          <div style="display:flex;gap:14px;margin-bottom:8px">
+            <div><div style="font-size:8px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.4px">NID</div><div style="font-size:11px;font-weight:700;color:#7DD3FC" id="nid-id">RW-1991-047821-G</div></div>
+            <div><div style="font-size:8px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.4px">DOB</div><div style="font-size:11px;font-weight:700;color:#fff" id="nid-dob">14 Aug 1991</div></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span style="background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:2px 9px;font-size:9px;font-weight:700;color:#fff" id="nid-lvl">Gold Citizen ✦</span>
+            <span style="font-size:8px;color:rgba(255,255,255,.3)">Tap to flip →</span>
+          </div>
+        </div>
+        <div class="nid-face nid-b">
+          <div style="font-size:10px;font-weight:700;color:#fff;margin-bottom:8px">DIGITAL CREDENTIALS</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:7px">
+            <div style="background:rgba(255,255,255,.1);border-radius:6px;padding:6px 8px"><div style="font-size:8px;color:rgba(255,255,255,.5)">PROVINCE</div><div style="font-size:10px;font-weight:700;color:#fff" id="nid-prov">Kigali City</div></div>
+            <div style="background:rgba(255,255,255,.1);border-radius:6px;padding:6px 8px"><div style="font-size:8px;color:rgba(255,255,255,.5)">TRUST SCORE</div><div style="font-size:10px;font-weight:700;color:#7DD3FC">87/100</div></div>
+            <div style="background:rgba(255,255,255,.1);border-radius:6px;padding:6px 8px"><div style="font-size:8px;color:rgba(255,255,255,.5)">BIOMETRIC</div><div style="font-size:10px;font-weight:700;color:#fff">Active ✓</div></div>
+            <div style="background:rgba(255,255,255,.1);border-radius:6px;padding:6px 8px"><div style="font-size:8px;color:rgba(255,255,255,.5)">L8 CHAIN</div><div style="font-size:10px;font-weight:700;color:#fff">Anchored</div></div>
+          </div>
+          <div style="font-family:monospace;font-size:8px;color:rgba(0,200,150,.65);background:rgba(255,255,255,.06);border-radius:5px;padding:5px 8px;word-break:break-all;line-height:1.3">🔗 0x4f9c2b8a1d3e7c6f...d7e1</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3-tier identity architecture -->
+  <div style="padding:0 16px">
+    <div class="sh2"><h3>Identity Architecture (RIP)</h3></div>
+    <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:14px" id="id-tiers"></div>
+    <div class="sh2"><h3>Connected Systems</h3></div>
+    <div class="hscroll" style="margin-bottom:14px" id="id-conn"></div>
+    <div class="sh2"><h3>Trust Score Breakdown</h3></div>
+    <div class="card card-sm" id="trust-bk"></div>
+    <!-- Phone switch -->
+    <div style="background:linear-gradient(135deg,#FFFBEB,#FEF3C7);border:2px dashed #FCD34D;border-radius:var(--rl);padding:13px 15px;display:flex;align-items:center;gap:10px;cursor:pointer;margin-top:12px" onclick="openMo('mo-switch')">
+      <div style="font-size:26px">📱</div>
+      <div style="flex:1"><div style="font-size:13px;font-weight:800;color:var(--t1)">Switch Phone Number</div><div style="font-size:10px;color:var(--sub);margin-top:1px">Wallet follows your BISE identity, not your SIM</div></div>
+      <span style="font-size:20px;color:#D97706">›</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ SCORES ═══════════ -->
+<div id="s-scores" class="scr">
+  <!-- Score hero -->
+  <div class="score-hero-bg">
+    <div class="shb" style="width:160px;height:160px;background:radial-gradient(circle,rgba(0,200,150,.15),transparent 70%);top:-30px;right:-20px"></div>
+    <div style="position:relative;z-index:1">
+      <div style="font-size:9px;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.7px;margin-bottom:3px">Master Intelligence Score</div>
+      <div style="display:flex;align-items:flex-end;gap:8px;margin-bottom:3px">
+        <div style="font-family:'Syne',sans-serif;font-size:52px;font-weight:800;color:#fff;letter-spacing:-2px;line-height:1" id="sh-score">784</div>
+        <div style="margin-bottom:8px">
+          <div style="font-family:'Syne',sans-serif;font-size:14px;font-weight:800;color:rgba(255,255,255,.7)" id="sh-grade">B+ Grade</div>
+          <div style="font-size:10px;color:rgba(255,255,255,.45)" id="sh-rank">Top 23% Kigali</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <span class="tag tdark" id="sh-level">Gold Citizen ✦</span>
+        <span class="tag tdark" id="sh-trend">↑ +19 this month</span>
+        <span class="tag tdark">BISE Verified</span>
+      </div>
+    </div>
+  </div>
+  <!-- Persona chips -->
+  <div class="persona-chips" id="persona-chips"></div>
+  <!-- 6 score cards -->
+  <div class="sc6-grid" id="sc6-grid"></div>
+  <!-- Radar -->
+  <div style="padding:0 16px 8px">
+    <div class="sh2" style="margin-top:0"><h3>Behavioral Profile</h3></div>
+    <div class="card" style="padding:10px"><svg id="radar-svg" width="100%" viewBox="0 0 220 200"></svg></div>
+  </div>
+  <!-- History chart -->
+  <div style="padding:0 16px 90px">
+    <div class="sh2"><h3>Score History</h3></div>
+    <div class="card" style="padding:10px"><svg id="hist-svg" width="100%" viewBox="0 0 340 120"></svg></div>
+    <button class="btn btn-g" style="margin-top:12px" onclick="nav('marketplace')">🏦 View Loan Offers</button>
+  </div>
+</div>
+
+<!-- ═══════════ WALLET ═══════════ -->
+<div id="s-wallet" class="scr">
+  <div class="w-top">
+    <div style="font-size:9px;color:var(--sub);text-transform:uppercase;letter-spacing:.4px;margin-bottom:2px">Total Balance</div>
+    <div style="font-family:'Syne',sans-serif;font-size:28px;font-weight:800;color:var(--navy);letter-spacing:-1px;margin-bottom:2px" id="w-bal">RWF 847,500</div>
+    <div style="font-size:10px;color:var(--sub);margin-bottom:10px">BISE-WAL-3847-2901</div>
+    <div style="display:flex;gap:7px">
+      <button class="btn btn-g btn-sm" style="flex:1;margin-bottom:0" onclick="wTab('send')">📤 Send</button>
+      <button class="btn btn-out btn-sm" style="flex:1;margin-bottom:0" onclick="wTab('receive')">📥 Receive</button>
+      <button class="btn btn-out btn-sm" style="flex:1;margin-bottom:0" onclick="wTab('qr')">📷 QR</button>
+    </div>
+  </div>
+  <!-- Account row -->
+  <div class="hscroll" style="padding:10px 16px 0" id="w-accs"></div>
+  <!-- rSWITCH mini card -->
+  <div style="margin:10px 16px 0;background:var(--navy);border-radius:var(--r);padding:11px 13px;display:flex;align-items:center;gap:10px;cursor:pointer" onclick="nav('rswitch')">
+    <div style="width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--g),var(--b));display:flex;align-items:center;justify-content:center;font-size:15px">⚡</div>
+    <div style="flex:1"><div style="font-size:12px;font-weight:800;color:#fff">rSWITCH Active</div><div style="font-size:10px;color:rgba(255,255,255,.45);margin-top:1px">T+0 settlement · 47,821 txns today</div></div>
+    <div class="live-dot"></div>
+    <span style="color:rgba(255,255,255,.4);font-size:18px">›</span>
+  </div>
+  <!-- Tabs -->
+  <div class="w-tabs">
+    <div class="w-tab on" id="wt-history" onclick="wTab('history',this)">History</div>
+    <div class="w-tab" id="wt-send" onclick="wTab('send',this)">Send</div>
+    <div class="w-tab" id="wt-receive" onclick="wTab('receive',this)">Receive</div>
+    <div class="w-tab" id="wt-qr" onclick="wTab('qr',this)">QR Pay</div>
+  </div>
+  <!-- Panels -->
+  <div class="w-pane on" id="wp-history" style="overflow-y:auto;padding-bottom:90px">
+    <div id="w-txns"></div>
+  </div>
+  <div class="w-pane" id="wp-send">
+    <div id="send-ok" style="display:none;background:var(--gl);border:1px solid var(--gm);border-radius:var(--rs);padding:9px 12px;margin-bottom:10px;font-size:12px;font-weight:600;color:var(--g2)">✅ Sent via BISE identity</div>
+    <label class="field-lbl">Recipient</label>
+    <input class="inp" id="s-to" placeholder="+250 7XX or Wallet ID"/>
+    <label class="field-lbl">Amount (RWF)</label>
+    <input class="inp" id="s-amt" type="number" placeholder="0" style="font-family:'Syne',sans-serif;font-size:24px;font-weight:800"/>
+    <button class="btn btn-g" onclick="doSend()">📤 Send Money</button>
+  </div>
+  <div class="w-pane" id="wp-receive">
+    <div class="card card-sm" id="w-recv"></div>
+  </div>
+  <div class="w-pane" id="wp-qr" style="align-items:center;padding-top:16px">
+    <div style="width:160px;height:160px;background:var(--bg);border-radius:var(--r);border:2px solid var(--g);padding:12px;display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin-bottom:10px" id="qr-box"></div>
+    <div style="font-size:13px;font-weight:700;color:var(--t1)">BISE-WAL-3847-2901</div>
+    <div style="font-size:10px;color:var(--sub);margin-top:2px">+250 782 441 023</div>
+  </div>
+</div>
+
+<!-- ═══════════ MARKETPLACE ═══════════ -->
+<div id="s-marketplace" class="scr">
+  <!-- Hero score bar -->
+  <div style="background:linear-gradient(135deg,var(--navy),var(--n3));padding:12px 16px;flex-shrink:0;display:flex;align-items:center;gap:12px;position:relative;overflow:hidden">
+    <div style="position:absolute;top:-20px;right:-20px;width:100px;height:100px;border-radius:50%;background:rgba(0,200,150,.1)"></div>
+    <div style="position:relative;z-index:1">
+      <div style="font-size:8px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.5px">Your Score Unlocks</div>
+      <div style="font-family:'Syne',sans-serif;font-size:28px;font-weight:800;color:#fff;letter-spacing:-1px" id="mkt-score">784</div>
+    </div>
+    <div style="flex:1;position:relative;z-index:1">
+      <div style="font-size:11px;font-weight:700;color:rgba(255,255,255,.8)" id="mkt-desc">Pre-approved at 5 institutions</div>
+      <div style="font-size:10px;color:rgba(255,255,255,.45);margin-top:2px">Best rate: <strong style="color:var(--g)">9% p.a.</strong></div>
+    </div>
+  </div>
+  <div class="mkt-tabs">
+    <div class="mkt-tab on" onclick="mktTab('banking',this)">🏦 Banking</div>
+    <div class="mkt-tab" onclick="mktTab('agri',this)">🌾 Agri</div>
+    <div class="mkt-tab" onclick="mktTab('sme',this)">🏢 SME</div>
+    <div class="mkt-tab" onclick="mktTab('education',this)">🎓 Education</div>
+    <div class="mkt-tab" onclick="mktTab('gov',this)">🏛️ Gov</div>
+  </div>
+  <div class="mkt-pane on" id="mp-banking" id="mp-banking"></div>
+  <div class="mkt-pane" id="mp-agri"></div>
+  <div class="mkt-pane" id="mp-sme"></div>
+  <div class="mkt-pane" id="mp-education"></div>
+  <div class="mkt-pane" id="mp-gov"></div>
+</div>
+
+<!-- ═══════════ CREDENTIALS ═══════════ -->
+<div id="s-credentials" class="scr" style="background:var(--bg);overflow-y:auto;padding:10px 16px 90px">
+  <div style="background:linear-gradient(135deg,#1a1a2e,#16213e);border-radius:var(--rl);padding:14px 16px;margin-bottom:12px;position:relative;overflow:hidden">
+    <div style="position:absolute;top:-20px;right:-20px;width:100px;height:100px;border-radius:50%;background:rgba(139,92,246,.15)"></div>
+    <div style="font-size:9px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.6px;position:relative;z-index:1">Learning Credential Sub-Wallet</div>
+    <div style="font-family:'Syne',sans-serif;font-size:18px;font-weight:800;color:#fff;margin:3px 0;position:relative;z-index:1">Knowledge Portfolio</div>
+    <div style="display:flex;gap:6px;margin-top:8px;position:relative;z-index:1">
+      <span class="tag tdark">4 Verified</span>
+      <span class="tag tdark">On-Chain ✓</span>
+      <span class="tag tdark">+34 BISE pts</span>
+    </div>
+  </div>
+  <div class="sh2" style="margin-top:4px"><h3>Verified Credentials</h3><a>Blockchain ✓</a></div>
+  <div class="g2" id="cred-cards" style="margin-bottom:14px"></div>
+  <div class="sh2"><h3>Active Learning Paths</h3></div>
+  <div id="learning-list" style="margin-bottom:14px"></div>
+  <div class="sh2"><h3>Sub-Wallet Architecture</h3></div>
+  <div class="card" id="cred-arch"></div>
+</div>
+
+<!-- ═══════════ AI ADVISOR ═══════════ -->
+<div id="s-ai" class="scr" style="padding-bottom:0">
+  <div style="background:linear-gradient(135deg,var(--navy),var(--n3));padding:10px 14px 12px;flex-shrink:0;display:flex;align-items:center;gap:9px">
+    <div style="width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--g),var(--b));display:flex;align-items:center;justify-content:center;font-size:16px">🤖</div>
+    <div style="flex:1"><div style="font-size:13px;font-weight:800;color:#fff">BISE Personal Finance AI</div><div style="font-size:10px;color:rgba(255,255,255,.5)">Powered by Claude · Score-aware</div></div>
+    <div class="live-dot"></div>
+  </div>
+  <div class="hscroll" style="padding:8px 14px 4px;flex-shrink:0" id="ai-chips"></div>
+  <div class="chat-body" id="chat-body"></div>
+  <div class="chat-inp-row">
+    <input class="chat-inp" id="ci" placeholder="Ask about your score, loans, savings..." onkeydown="if(event.key==='Enter')sendAI()"/>
+    <div class="csend" onclick="sendAI()">↑</div>
+  </div>
+</div>
+
+<!-- ═══════════ GOV DASHBOARD ═══════════ -->
+<div id="s-govdash" class="scr" style="overflow-y:auto;padding-bottom:90px">
+  <div class="gov-hero-bg">
+    <div style="position:absolute;top:-20px;right:-20px;width:130px;height:130px;border-radius:50%;background:rgba(0,200,150,.1)"></div>
+    <div style="position:relative;z-index:1">
+      <div style="font-size:9px;color:rgba(255,255,255,.5);letter-spacing:.8px;text-transform:uppercase;margin-bottom:3px">Ministry of ICT & Innovation</div>
+      <div style="font-family:'Syne',sans-serif;font-size:18px;font-weight:800;color:#fff;margin-bottom:2px">National Intelligence</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag tdark"><span class="live-dot" style="width:5px;height:5px;margin-right:3px;vertical-align:middle"></span>Live</span><span class="tag tdark">BISE Engine Active</span><span class="tag tdark">rSWITCH ⚡</span></div>
+    </div>
+  </div>
+  <!-- Gov KPIs -->
+  <div style="padding:10px 16px 0">
+    <div class="g2" id="gov-kpis" style="margin-bottom:12px"></div>
+    <div class="sh2"><h3>Score by Province</h3></div>
+    <div class="card card-sm" id="rw-regions" style="margin-bottom:12px"></div>
+    <div class="sh2"><h3>National BISE Distribution</h3></div>
+    <div class="card" style="padding:10px;margin-bottom:12px">
+      <svg id="dist-svg" width="100%" viewBox="0 0 300 120"></svg>
+    </div>
+    <div class="sh2"><h3>Service Usage Today</h3></div>
+    <div class="card card-sm" id="gov-svc" style="margin-bottom:12px"></div>
+    <div class="sh2"><h3>10-Layer DPI Stack</h3></div>
+    <div class="card card-sm" id="dpi-stack"></div>
+  </div>
+</div>
+
+<!-- ═══════════ rSWITCH ═══════════ -->
+<div id="s-rswitch" class="scr" style="overflow-y:auto;padding-bottom:90px">
+  <div class="gov-hero-bg" style="background:linear-gradient(135deg,#0a0a1a,#0a2040,#0a3060)">
+    <div style="font-size:9px;color:rgba(255,255,255,.5);letter-spacing:.8px;text-transform:uppercase;margin-bottom:3px">BNR — National Payment Infrastructure</div>
+    <div style="font-family:'Syne',sans-serif;font-size:18px;font-weight:800;color:#fff;margin-bottom:6px">rSWITCH Network</div>
+    <div style="display:flex;gap:6px"><span class="tag tdark">⚡ T+0</span><span class="tag tdark">ISO 20022</span><span class="tag tdark" id="rsw-count">47,821 txns</span></div>
+  </div>
+  <div style="padding:10px 16px">
+    <!-- Animated network SVG -->
+    <div class="rsw-bg" style="padding:14px;margin-bottom:12px">
+      <div style="font-size:12px;font-weight:800;color:#fff;margin-bottom:3px">Network Topology</div>
+      <div style="font-size:10px;color:rgba(255,255,255,.45);margin-bottom:10px">Live transaction routing · Rwanda payment grid</div>
+      <svg id="rsw-svg" viewBox="0 0 360 200" style="width:100%;height:200px"></svg>
+    </div>
+    <!-- Node chips -->
+    <div class="sh2"><h3>Connected Institutions</h3></div>
+    <div class="hscroll" style="margin-bottom:12px" id="rsw-nodes"></div>
+    <!-- Stats -->
+    <div class="card card-sm" style="margin-bottom:12px;background:var(--navy);border-color:rgba(255,255,255,.08)">
+      <div style="font-size:12px;font-weight:800;color:#fff;margin-bottom:9px">Transaction Statistics</div>
+      <div id="rsw-stats"></div>
+    </div>
+    <!-- Live feed -->
+    <div class="sh2"><h3>Live Transaction Feed</h3><div style="display:flex;align-items:center;gap:4px"><div class="live-dot"></div><span style="font-size:11px;font-weight:600;color:var(--g)">Live</span></div></div>
+    <div class="rsw-bg" style="padding:12px" id="rsw-feed"></div>
+  </div>
+</div>
+
+<!-- BOTTOM NAV -->
+<div id="bnav">
+  <div class="bt on" id="bn-home" onclick="nav('home')"><div class="bi">🏠</div><div class="bl2">Home</div><div class="bdot"></div></div>
+  <div class="bt" id="bn-wallet" onclick="nav('wallet')"><div class="bi">💳</div><div class="bl2">Wallet</div><div class="bdot"></div></div>
+  <div class="bt" id="bn-marketplace" onclick="nav('marketplace')"><div class="bi">🏪</div><div class="bl2">Markets</div><div class="bdot"></div></div>
+  <div class="bt" id="bn-scores" onclick="nav('scores')"><div class="bi">📊</div><div class="bl2">BISE</div><div class="bdot"></div></div>
+  <div class="bt" id="bn-ai" onclick="nav('ai')"><div class="bi">🤖</div><div class="bl2">AI</div><div class="bdot"></div></div>
+</div>
+
+</div><!-- /phone -->
+</div><!-- /stage -->
+
+<!-- MODALS -->
+<div id="mo-notif" class="mo" onclick="closeMo('mo-notif')">
+  <div class="ms" onclick="event.stopPropagation()">
+    <div class="mhandle"></div>
+    <div class="mo-h">Notifications</div>
+    <div id="notif-items"></div>
+    <button class="btn btn-out" onclick="closeMo('mo-notif')">Close</button>
+  </div>
+</div>
+
+<div id="mo-svc" class="mo" onclick="closeMo('mo-svc')">
+  <div class="ms" onclick="event.stopPropagation()">
+    <div class="mhandle"></div>
+    <div id="svc-ok" style="display:none;text-align:center;padding:16px 0"><div style="font-size:48px;margin-bottom:8px">✅</div><div class="mo-h">Submitted!</div><div class="mo-sub" id="svc-ref">Ref: RW-00000000</div></div>
+    <div id="svc-form">
+      <div style="display:flex;gap:10px;align-items:center;margin-bottom:12px"><span style="font-size:28px" id="svc-ic">🪪</span><div><div class="mo-h" id="svc-t">Service</div><div style="font-size:12px;color:var(--sub)" id="svc-s">Sub</div></div></div>
+      <div style="background:var(--gl);border:1px solid var(--gm);border-radius:var(--rs);padding:8px 11px;margin-bottom:10px;font-size:11px;font-weight:600;color:var(--t2)">✓ Pre-filled: BISE identity · NID · Province</div>
+      <input class="minp" placeholder="Purpose / Reason"/>
+      <button class="btn btn-g" onclick="submitSvc()">🏛️ Submit via BISE Identity</button>
+      <button class="btn btn-out" onclick="closeMo('mo-svc')">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<div id="mo-loan" class="mo" onclick="closeMo('mo-loan')">
+  <div class="ms" onclick="event.stopPropagation()">
+    <div class="mhandle"></div>
+    <div id="loan-ok" style="display:none;text-align:center;padding:16px 0"><div style="font-size:48px;margin-bottom:8px">🎉</div><div class="mo-h" style="color:var(--g2)">APPROVED!</div><div class="mo-sub">Funds arrive in your wallet in 2hrs</div><span class="tag tg" id="loan-ref">Ref: BK-000000</span></div>
+    <div id="loan-form">
+      <div class="mo-h" id="ln-bank">Bank</div>
+      <div class="mo-sub" id="ln-prod">Product</div>
+      <div class="g3" style="margin-bottom:12px" id="ln-stats"></div>
+      <div style="background:var(--gl);border:1px solid var(--gm);border-radius:var(--rs);padding:8px 11px;margin-bottom:12px;font-size:11px;font-weight:600;color:var(--t2)">Your BISE score qualifies for preferred rate.</div>
+      <button class="btn btn-g" onclick="applyLoan()">✅ Apply — BISE Verified</button>
+      <button class="btn btn-out" onclick="closeMo('mo-loan')">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<div id="mo-switch" class="mo" onclick="closeMo('mo-switch')">
+  <div class="ms" onclick="event.stopPropagation()">
+    <div class="mhandle"></div>
+    <div class="sw-steps" id="sw-steps"></div>
+    <div id="sw-body"></div>
+  </div>
+</div>
+
